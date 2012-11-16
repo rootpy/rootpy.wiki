@@ -1,4 +1,5 @@
 
+
 ## Coding Sprint: MPI Heidelberg, November 18-21, 2012
 
 This is rootpy's first ever coding sprint initiated by Christoph Deil and Noel Dawe.
