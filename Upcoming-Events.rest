@@ -12,7 +12,7 @@ Tasks
 
 * documentation
 * tutorial and examples
-* post new documentation and example on rootpy.org
+* post new documentation and examples on rootpy.org
 * rewrite the registry system
 * rewrite the automatic dictionary generation system
 * conversion of ROOT histograms into NumPy arrays
