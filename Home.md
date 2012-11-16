@@ -1,1 +1,1 @@
-Upcoming Events
+[Upcoming Events](https://github.com/rootpy/rootpy/wiki/Upcoming-Events)
