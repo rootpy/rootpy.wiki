@@ -1,5 +1,5 @@
-[Release Schedule](https://github.com/rootpy/rootpy/wiki/Release-Schedule)
-[Upcoming Events](https://github.com/rootpy/rootpy/wiki/Upcoming-Events)
+* [Release Schedule](https://github.com/rootpy/rootpy/wiki/Release-Schedule)
+* [Upcoming Events](https://github.com/rootpy/rootpy/wiki/Upcoming-Events)
 
 Useful links:
 
