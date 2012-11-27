@@ -3,5 +3,6 @@
 
 Useful links:
 
-* http://root.cern.ch/drupal/content/cling
-* http://indico.cern.ch/contributionDisplay.py?contribId=255&confId=149557
+* ROOT 6: http://root.cern.ch/drupal/content/way-root-6
+* Cling: http://root.cern.ch/drupal/content/cling
+* Cling at CHEP 2012: http://indico.cern.ch/contributionDisplay.py?contribId=255&confId=149557
