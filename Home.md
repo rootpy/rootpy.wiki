@@ -4,6 +4,7 @@
 Useful links:
 
 * rootpy on Ohloh: https://www.ohloh.net/p/rootpy
+* ROOT docs on Python bindings: ftp://root.cern.ch/root/doc/19PythonRuby.pdf
 * ROOT 6: http://root.cern.ch/drupal/content/way-root-6
 * Cling: http://root.cern.ch/drupal/content/cling
 * Cling at CHEP 2012: http://indico.cern.ch/contributionDisplay.py?contribId=255&confId=149557
