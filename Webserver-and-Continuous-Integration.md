@@ -13,6 +13,11 @@ rootpy.org contains links to the following pages:
 * rootpy.org/root_numpy/docs and rootpy.org/root_numpy/devdocs show the latest released and master root_numpy docs.
 * rootpy.org/rootpy/coverage and rootpy.org/root_numpy/coverage show the latest coverage reports.
 
+The rootpy and root_numpy docs are built on ci.rootpy.org, not gh-pages, because some parts of the documentation require e.g. ROOT and matplotlib and IPython nbconvert.
+The docs, coverage reports etc. are uploaded from mac-ci.mooo.com to rootpy.org if the builds succeed (automatically for the devdocs, manually? for the docs).
+
+TODO: add automatic pep8 checks and for fun https://github.com/pydata/vbench speed benchmarks.
+
 # Continuous integration: ci.rootpy.org
 
 travis-ci.org is a free open source build service which integrates very nicely with github (e.g. automatic testing of pull requests). However there we can only test 32-bit Ubuntu with Python 2.7 and 3.2 and numpy 1.6 (because these can quickly be installed with apt-get).
@@ -46,5 +51,4 @@ Currently we are testing the following projects on Jenkins:
 * ... TODO: describe build matrix (i.e. compiler / Python / ROOT versions)
 
 Feel free to contact the rootpy-dev mailing list if you want to contribute (with a Linux box, or setting up software and builds) or add your scientific python project (as long as there's build capacity), or contact @ndawe or @cdeil directly.
-
 
