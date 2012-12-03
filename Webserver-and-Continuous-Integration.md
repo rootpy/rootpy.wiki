@@ -22,8 +22,8 @@ We also want to support rootpy and root_numpy on Macs and other Linux versions, 
 
 We are using Travis to test on 32-bit Ubuntu:
 
-[rootpy on Travis](https://travis-ci.org/#!/rootpy/rootpy)
-[root_numpy on Travis](https://travis-ci.org/#!/rootpy/root_numpy)
+* [rootpy on Travis](https://travis-ci.org/#!/rootpy/rootpy)
+* [root_numpy on Travis](https://travis-ci.org/#!/rootpy/root_numpy)
 
 This is using ROOT binaries produced by @cdeil on 32-bit Ubuntu 12.04 running in a Virtualbox (TODO: add documentation on commands to do this), then uploaded here: https://github.com/downloads/cdeil/root_numpy
 
