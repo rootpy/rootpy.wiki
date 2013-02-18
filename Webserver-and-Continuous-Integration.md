@@ -20,17 +20,79 @@ TODO: add automatic pep8 checks and for fun https://github.com/pydata/vbench spe
 
 # Continuous integration: ci.rootpy.org
 
-travis-ci.org is a free open source build service which integrates very nicely with github (e.g. automatic testing of pull requests). However there we can only test 32-bit Ubuntu with Python 2.7 and 3.2 and numpy 1.6 (because these can quickly be installed with apt-get).
+travis-ci.org is a free open source build service which integrates very nicely with github (e.g. automatic testing of pull requests). However there we can only test 64-bit Ubuntu with Python 2.7 and 3.2 and numpy 1.6 (because these can quickly be installed with apt-get).
 We also want to support rootpy and root_numpy on Macs and other Linux versions, so we have set up a Jenkins continuous integration server.
 
 ## Travis
 
-We are using Travis to test on 32-bit Ubuntu:
+We are using Travis to test on 64-bit Ubuntu:
 
 * [rootpy on Travis](https://travis-ci.org/#!/rootpy/rootpy)
 * [root_numpy on Travis](https://travis-ci.org/#!/rootpy/root_numpy)
 
-This is using ROOT binaries produced by @cdeil on 32-bit Ubuntu 12.04 running in a Virtualbox (TODO: add documentation on commands to do this), then uploaded here: https://github.com/downloads/cdeil/root_numpy
+This is using ROOT binaries produced on 64-bit Ubuntu 12.04 running in a Virtualbox.
+Ping @cdeil if there is an issue and these binaries e.g. need to be reproduced.
+
+Steps / commands to produce the binaries:
+
+* Install [VirtualBox](https://www.virtualbox.org)
+* Download an Ubuntu 12.04 desktop ISO disk image [here](http://www.ubuntu.com/download/desktop>), the desktop version has GNOME installed and is thus nicer to use than the server version, which doesn't come with a GUI.
+* Install the ISO as a virtual machine and start it.
+* Update, upgrade and install some essential tools: 
+```
+sudo apt-get update
+sudo apt-get upgrade
+sudo apt-get install emacs23 subversion git
+```
+* Install the [ROOT build prerequisites](http://root.cern.ch/drupal/content/build-prerequisites>):
+```
+sudo apt-get install dpkg-dev make g++ gcc binutils libx11-dev libxpm-dev libxft-dev libxext-dev
+```
+* While you're at it, install these packages so that you are set up for local rootpy development to e.g. test changes before making them in .travis.yml and running them on travis-ci: 
+```
+sudo apt-get install python-dev python-nose python-numpy python-matplotlib python-tables ipython-notebook
+sudo apt-get install python3-dev python3-nose python3-numpy ipython3
+```
+* Create a build directory:
+```
+mkdir ~/software
+cd ~/software
+mkdir ~/software/install
+```
+* Download all the ROOT versions you want to build [here](http://root.cern.ch/drupal/content/downloading-root):
+```
+svn co http://root.cern.ch/svn/root/tags/v5-34-03
+svn co http://root.cern.ch/svn/root/tags/v5-32-04
+```
+* We will build each ROOT version for Python 2 and Python 3 in place, so make a copy for the Python 3 builds:
+```
+cp -r v5-34-03 v5-34-03_Python3
+cp -r v5-32-04 v5-32-04_Python3
+```
+* Now we want to configure, build, install and make a tarball for each ROOT / Python version.
+It is easiest to open four shells and do this in parallel to be able to go get a coffee.
+To configure ROOT to use Python 3 a little trick is needed (see below).
+```
+  # Example: ROOT v5-34-03, Python 2:
+  cd v5-34-03
+  ./configure # Check output if python support was enabled
+  make -j 4
+  source bin/thisroot.sh
+  # Check if PyROOT is OK (TBrowser will quickly pop up and close):
+  python -c 'import ROOT; ROOT.TBrowser()'
+  make DESTDIR=/tmp install
+  mv /tmp/home/travis/software/v5-34-03 /home/travis/software/install/root_v5.34.03_Python_2.7
+  cd /home/deil/software/install/
+  tar zcvf root_v5.34.03_Python_2.7.tar.gz root_v5.34.03_Python_2.7
+```
+```
+  # Example: ROOT v5-34-03, Python 3:
+  cd v5-34-03_Python3
+  # Make ROOT use Python 3
+  mkdir bin && ln -s /usr/bin/python3 bin/python && export PATH=$PWD/bin:$PATH
+  ./configure --with-python-libdir=/usr/lib/python3.2/config-3.2mu
+  # The rest is analog to the Python 2 commands
+```
 
 ## Jenkins
 
@@ -51,4 +113,3 @@ Currently we are testing the following projects on Jenkins:
 * ... TODO: describe build matrix (i.e. compiler / Python / ROOT versions)
 
 Feel free to contact the rootpy-dev mailing list if you want to contribute (with a Linux box, or setting up software and builds) or add your scientific python project (as long as there's build capacity), or contact @ndawe or @cdeil directly.
-
