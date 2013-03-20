@@ -1,6 +1,7 @@
-===============
-Sprint Planning
-===============
+Presentation at the ROOT Users Workshop in Saas-Fee, Switzerland
+================================================================
+
+Abstract and slides are here: http://indico.cern.ch/contributionDisplay.py?contribId=15&confId=217511
 
 Coding Sprint: MPI Heidelberg, November 18-21, 2012
 ===================================================
