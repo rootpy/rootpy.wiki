@@ -61,7 +61,7 @@ mkdir ~/software/install
 ```
 * Download all the ROOT versions you want to build [here](http://root.cern.ch/drupal/content/downloading-root):
 ```
-svn co http://root.cern.ch/svn/root/tags/v5-34-03
+svn co http://root.cern.ch/svn/root/tags/v5-34-07
 svn co http://root.cern.ch/svn/root/tags/v5-32-04
 ```
 * We will build each ROOT version for Python 2 and Python 3 in place, so make a copy for the Python 3 builds:
