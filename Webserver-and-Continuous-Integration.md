@@ -42,7 +42,7 @@ Steps / commands to produce the binaries:
 ```
 sudo apt-get update
 sudo apt-get upgrade
-sudo apt-get install emacs23 subversion git
+sudo apt-get install emacs23 vim subversion git
 ```
 * Install the [ROOT build prerequisites](http://root.cern.ch/drupal/content/build-prerequisites>):
 ```
