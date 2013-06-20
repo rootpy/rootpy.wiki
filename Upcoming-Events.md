@@ -3,13 +3,13 @@
 
 ## Conferences and Workshops
 
-# ROOT Users' Workshop, Saas-Fee, Switzerland, March 11-14, 2013
+### ROOT Users' Workshop, Saas-Fee, Switzerland, March 11-14, 2013
 
 Abstract and slides are here: http://indico.cern.ch/contributionDisplay.py?contribId=15&confId=217511
 
 ## Coding Sprints
 
-# MPI Heidelberg, November 18-21, 2012
+### MPI Heidelberg, November 18-21, 2012
 Initiated by Christoph Deil and Noel Dawe, this is rootpy's first ever coding sprint.
 
 ###Tasks
