@@ -1,8 +1,8 @@
 **Note: What is described below is what we want to create in the next few days, not what is available now.**
 
-# Webserver: rootpy.org
+# Web Server: rootpy.org
 
-The landing page for rootpy is at http://rootpy.org/ (contact for this webserver: @ndawe)
+The landing page for rootpy is at http://rootpy.org/ (contact: @ndawe)
 
 At the moment it simply displays the rootpy Sphinx docs, but we want to set it up shortly so that rootpy.org is a top-level page (similar to ipython.org or astropy.org or scikit-image.org) generated via a sphinx project in a separate repo.
 rootpy.org contains links to the following pages:
@@ -11,19 +11,21 @@ rootpy.org contains links to the following pages:
 * rootpy.org/rootpy/docs shows the docs of the latest released rootpy version
 * rootpy.org/rootpy/devdocs shows the docs of the latest github master rootpy version
 * rootpy.org/root_numpy/docs and rootpy.org/root_numpy/devdocs show the latest released and master root_numpy docs.
-* rootpy.org/rootpy/coverage and rootpy.org/root_numpy/coverage show the latest coverage reports.
+* rootpy.org/coverage/rootpy and rootpy.org/coverage/root_numpy show the latest coverage reports.
 
 The rootpy and root_numpy docs are built on ci.rootpy.org, not gh-pages, because some parts of the documentation require e.g. ROOT and matplotlib and IPython nbconvert.
 The docs, coverage reports etc. are uploaded from mac-ci.mooo.com to rootpy.org if the builds succeed (automatically for the devdocs, manually? for the docs).
 
 TODO: add automatic pep8 checks and for fun https://github.com/pydata/vbench speed benchmarks.
 
-# Continuous integration: ci.rootpy.org
+# Continuous Integration
 
 travis-ci.org is a free open source build service which integrates very nicely with github (e.g. automatic testing of pull requests). However there we can only test 64-bit Ubuntu with Python 2.7 and 3.2 and numpy 1.6 (because these can quickly be installed with apt-get).
 We also want to support rootpy and root_numpy on Macs and other Linux versions, so we have set up a Jenkins continuous integration server.
 
 ## Travis
+
+**Note: The instructions below will be updated.
 
 We are using Travis to test on 64-bit Ubuntu:
 
