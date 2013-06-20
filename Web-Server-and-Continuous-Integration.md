@@ -7,11 +7,11 @@ The landing page for rootpy is at http://rootpy.org/ (contact: @ndawe)
 At the moment it simply displays the rootpy Sphinx docs, but we want to set it up shortly so that rootpy.org is a top-level page (similar to ipython.org or astropy.org or scikit-image.org) generated via a sphinx project in a separate repo.
 rootpy.org contains links to the following pages:
 
-* ci.rootpy.org forwards to mac-ci.mooo.com and shows the Jenkins continuous integration (CI) dashboard.
-* http://rootpy.org/docs shows the docs of the latest released rootpy version
-* http://rootpy.org/rootpy/devdocs shows the docs of the latest github master rootpy version
-* http://rootpy.org/root_numpy/docs and rootpy.org/root_numpy/devdocs show the latest released and master root_numpy docs.
-* http://rootpy.org/coverage/rootpy and http://rootpy.org/coverage/root_numpy show the latest coverage reports.
+* ci.rootpy.org will forward to mac-ci.mooo.com and show the Jenkins continuous integration (CI) dashboard.
+* rootpy.org/docs will show the docs of the latest released rootpy version
+* rootpy.org/devdocs will show the docs of the latest github master rootpy version
+* rootpy.org/root_numpy/docs and rootpy.org/root_numpy/devdocs will show the latest released and master root_numpy docs.
+* http://rootpy.org/coverage/rootpy and http://rootpy.org/coverage/root_numpy will show the latest coverage reports.
 
 The rootpy and root_numpy docs are built on ci.rootpy.org, not gh-pages, because some parts of the documentation require e.g. ROOT and matplotlib and IPython nbconvert.
 The docs, coverage reports etc. are uploaded from mac-ci.mooo.com to rootpy.org if the builds succeed (automatically for the devdocs, manually? for the docs).
