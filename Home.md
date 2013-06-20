@@ -1,6 +1,6 @@
 * [Release Schedule](https://github.com/rootpy/rootpy/wiki/Release-Schedule)
 * [Upcoming Events](https://github.com/rootpy/rootpy/wiki/Upcoming-Events)
-* [Webserver and Continuous Integration](https://github.com/rootpy/rootpy/wiki/Webserver-and-Continuous-Integration)
+* [Web Server and Continuous Integration](https://github.com/rootpy/rootpy/wiki/Web-Server-and-Continuous-Integration)
 
 Useful links:
 
