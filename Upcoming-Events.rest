@@ -3,8 +3,8 @@ Upcoming Events
 ===============
 
 
-ROOT Users Workshop in Saas-Fee, Switzerland, March 11-14, 2013
-===============================================================
+ROOT Users' Workshop, Saas-Fee, Switzerland, March 11-14, 2013
+==============================================================
 
 Abstract and slides are here: http://indico.cern.ch/contributionDisplay.py?contribId=15&confId=217511
 
