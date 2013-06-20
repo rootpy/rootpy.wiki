@@ -1,4 +1,4 @@
-**Note: What is described below is what we want to create in the next few days, not what is available now.**
+**UNDER CONSTRUCTION**
 
 # Web Server: rootpy.org
 
@@ -25,7 +25,7 @@ We also want to support rootpy and root_numpy on Macs and other Linux versions, 
 
 ## Travis
 
-**Note: The instructions below will be updated.
+**UNDER CONSTRUCTION**
 
 We are using Travis to test on 64-bit Ubuntu:
 
