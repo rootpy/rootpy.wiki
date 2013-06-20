@@ -18,7 +18,7 @@ The docs, coverage reports etc. are uploaded from mac-ci.mooo.com to rootpy.org 
 
 TODO: add automatic pep8 checks and for fun https://github.com/pydata/vbench speed benchmarks.
 
-# Continuous Integration
+# Continuous Integration with Travis and Jenkins
 
 travis-ci.org is a free open source build service which integrates very nicely with github (e.g. automatic testing of pull requests). However there we can only test 64-bit Ubuntu with Python 2.7 and 3.2 and numpy 1.6 (because these can quickly be installed with apt-get).
 We also want to support rootpy and root_numpy on Macs and other Linux versions, so we have set up a Jenkins continuous integration server.
