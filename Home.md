@@ -5,7 +5,7 @@
 Useful links:
 
 * http://rootpy.org
-* http://rootpy.org/intro.pdf
+* ROOT Users' Workshop 2013: http://indico.cern.ch/event/217511/contribution/15
 * rootpy on Ohloh: https://www.ohloh.net/p/rootpy
 * ROOT API Changes / Compatibility: http://upstream-tracker.org/versions/root.html
 * ROOT docs on Python bindings: ftp://root.cern.ch/root/doc/19PythonRuby.pdf
