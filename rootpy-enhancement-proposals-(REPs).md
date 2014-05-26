@@ -22,7 +22,7 @@ Have some spare cycles? Feel free to contribute to any of the following enhancem
   * new functions in root_numpy?
   * http://root.cern.ch/root/html/RooDataSet.html
 * more RooFit/RooStats coverage
-  * also consider adding common stats functions
+  * also consider adding common stats functions collected from various CINT macros floating around
 * improved IPython integration
   * embedded ROOT canvases that are interactive? JavaScript widget for IPython
   * fetch and cache ROOT documentation on-demand for a class/method/function
