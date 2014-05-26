@@ -52,4 +52,4 @@ Have some spare cycles? Feel free to contribute to any of the following enhancem
   * new package root_blaze or blazing_root? ;)
   * fork root_numpy?
   * direct ROOT -> blaze interface that supports out-of-core computation, and distributed or streamed data?
-  * large ROOT datasets (TChains/TTrees) behave transparently as in-memory NumPy arrays
+  * a large ROOT dataset (TChain/TTree) behaves transparently as one "in-memory" NumPy array
