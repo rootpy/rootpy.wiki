@@ -5,8 +5,9 @@
   * automatic argument/return converters (colours, etc.)
 * improved IPython integration
   * embedded ROOT canvases that are interactive? JavaScript widget for IPython
-  *   fetch and cache ROOT documentation on-demand for a class/method/function
+  * fetch and cache ROOT documentation on-demand for a class/method/function
 * Python 3 support
+  * root_numpy must support use of PyCapsules in addition to PyCObjects
 * non-CPython support (PyPy)
   * watch development of PyPyROOT http://root.cern.ch/drupal/content/pypyroot
 * ROOT <-> blaze: the next generation of NumPy
