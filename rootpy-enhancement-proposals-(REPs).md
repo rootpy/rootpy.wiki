@@ -3,6 +3,7 @@
 * automatic pythonizations
   * ROOT get/setters -> python descriptors
   * automatic argument/return converters (colours, etc.)
+  * see https://github.com/rootpy/rootpy/pull/366
 * improve the logger exception handling
   * see https://github.com/rootpy/rootpy/issues/212
 * improved IPython integration
