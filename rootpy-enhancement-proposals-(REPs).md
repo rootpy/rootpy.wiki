@@ -3,6 +3,8 @@
 * automatic pythonizations
   * ROOT get/setters -> python descriptors
   * automatic argument/return converters (colours, etc.)
+* improve the logger exception handling
+  * see https://github.com/rootpy/rootpy/issues/212
 * improved IPython integration
   * embedded ROOT canvases that are interactive? JavaScript widget for IPython
   * fetch and cache ROOT documentation on-demand for a class/method/function
