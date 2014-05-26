@@ -14,6 +14,8 @@
 * create TMVA datasets directly from NumPy arrays
   * new functions in root_numpy?
   * http://root.cern.ch/root/html524/TMVA__DataSet.html
+* RooDataset <-> NumPy array conversion
+  * http://root.cern.ch/root/html/RooDataSet.html
 * improved IPython integration
   * embedded ROOT canvases that are interactive? JavaScript widget for IPython
   * fetch and cache ROOT documentation on-demand for a class/method/function
