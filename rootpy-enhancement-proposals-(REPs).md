@@ -5,7 +5,7 @@
   * layout and organization of documentation at [rootpy.org](http://www.rootpy.org)
 * automatic pythonizations
   * ROOT get/setters -> python descriptors
-  * automatic argument/return converters (colours, etc.)
+  * automatic argument/return converters (colours, automate ``asrootpy()``)
   * see https://github.com/rootpy/rootpy/pull/366
 * improve the logger exception handling
   * see https://github.com/rootpy/rootpy/issues/212
