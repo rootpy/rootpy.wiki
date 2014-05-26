@@ -1,5 +1,8 @@
-* improve test coverage (root_numpy already has 100% coverage but rootpy is far behind that)
-* improve documentation coverage
+* improve test coverage
+  * root_numpy already has 100% coverage but coverage is lacking in rootpy
+* improve documentation
+  * coverage
+  * layout and organization of documentation at rootpy.org
 * automatic pythonizations
   * ROOT get/setters -> python descriptors
   * automatic argument/return converters (colours, etc.)
