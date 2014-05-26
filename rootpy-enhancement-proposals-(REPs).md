@@ -12,6 +12,7 @@ Have some spare cycles? Feel free to contribute to any of the following enhancem
 * automatic pythonizations
   * ROOT get/setters -> python descriptors
   * automatic argument/return converters (colours, automate ``asrootpy()``)
+  * automatic keyword argument support 
   * will reduce the amount of boilerplate code in rootpy
   * see https://github.com/rootpy/rootpy/pull/366
 * improve the logger exception handling
