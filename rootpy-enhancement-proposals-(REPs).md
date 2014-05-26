@@ -15,7 +15,7 @@ Have some spare cycles? Feel free to contribute to any of the following enhancem
   * see https://github.com/rootpy/rootpy/pull/366
 * improve the logger exception handling
   * see https://github.com/rootpy/rootpy/issues/212
-* create TMVA datasets directly from NumPy arrays
+* quickly create TMVA datasets directly from NumPy arrays
   * new functions in root_numpy?
   * http://root.cern.ch/root/html524/TMVA__DataSet.html
   * compare TMVA with scikit-learn
