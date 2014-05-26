@@ -12,6 +12,7 @@
   * root_numpy must support use of PyCapsules in addition to PyCObjects
 * non-CPython support (PyPy)
   * watch development of PyPyROOT http://root.cern.ch/drupal/content/pypyroot
+  * see https://github.com/rootpy/rootpy/pull/433
 * ROOT <-> blaze: the next generation of NumPy
   * new package root_blaze or blazing_root? ;)
   * fork root_numpy?
