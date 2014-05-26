@@ -26,7 +26,7 @@ Have some spare cycles? Feel free to contribute to any of the following enhancem
   * http://root.cern.ch/root/html/RooDataSet.html
 * more RooFit/RooStats coverage
   * add common stats functions collected from various CINT macros floating around
-  * automated RooWorkspace diagnostics (an online service?)
+  * automated RooWorkspace diagnostics (command-line tools and browser interface)
 * improved IPython integration
   * embedded ROOT canvases that are interactive? JavaScript widget for IPython
   * fetch and cache ROOT documentation on-demand for a class/method/function
