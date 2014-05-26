@@ -18,11 +18,14 @@ Have some spare cycles? Feel free to contribute to any of the following enhancem
   * see https://github.com/rootpy/rootpy/pull/366
 * improve the logger exception handling
   * see https://github.com/rootpy/rootpy/issues/212
-* quickly create TMVA datasets directly from NumPy arrays
-  * new functions in root_numpy?
-  * http://root.cern.ch/root/html524/TMVA__DataSet.html
+* subclass TMVA classes and implement useful pythonizations
+  * quickly create TMVA datasets directly from NumPy arrays
+    * new functions in root_numpy?
+    * http://root.cern.ch/root/html524/TMVA__DataSet.html
+  * apply TMVA classifiers/regressors directly on NumPy arrays
+    * new functions in root_numpy?
   * compare TMVA with scikit-learn
-  * see http://betatim.github.io/posts/matching-machine-learning/
+    * see http://betatim.github.io/posts/matching-machine-learning/
 * RooDataset <-> NumPy array conversion
   * new functions in root_numpy?
   * http://root.cern.ch/root/html/RooDataSet.html
