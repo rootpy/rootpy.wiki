@@ -1,3 +1,5 @@
+Proposed improvements to the rootpy projects (rootpy, root_numpy, ...) are collected and summarized below. Have some spare cycles? Feel free to contribute to any of the following enhancements, or a new enhancement of your own.
+
 * improve test coverage
   * root_numpy already has 100% coverage but coverage is lacking in rootpy
 * improve documentation
@@ -17,6 +19,7 @@
 * RooDataset <-> NumPy array conversion
   * new functions in root_numpy?
   * http://root.cern.ch/root/html/RooDataSet.html
+* more RooFit/RooStats coverage
 * improved IPython integration
   * embedded ROOT canvases that are interactive? JavaScript widget for IPython
   * fetch and cache ROOT documentation on-demand for a class/method/function
