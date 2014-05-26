@@ -18,7 +18,8 @@ Have some spare cycles? Feel free to contribute to any of the following enhancem
 * create TMVA datasets directly from NumPy arrays
   * new functions in root_numpy?
   * http://root.cern.ch/root/html524/TMVA__DataSet.html
-  * compare TMVA with scikit-learn (see http://betatim.github.io/posts/matching-machine-learning/)
+  * compare TMVA with scikit-learn
+  * see http://betatim.github.io/posts/matching-machine-learning/
 * RooDataset <-> NumPy array conversion
   * new functions in root_numpy?
   * http://root.cern.ch/root/html/RooDataSet.html
