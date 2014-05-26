@@ -5,8 +5,9 @@ Have some spare cycles? Feel free to contribute to any of the following enhancem
 * improve test coverage
   * root_numpy already has 100% coverage but coverage is lacking in rootpy
 * improve documentation
-  * coverage
-  * layout and organization of documentation at [rootpy.org](http://www.rootpy.org)
+  * increase coverage
+  * add missing API docs using the NumPy doc format: https://github.com/numpy/numpy/blob/master/doc/HOWTO_DOCUMENT.rst.txt
+  * improve layout and organization of documentation at [rootpy.org](http://www.rootpy.org)
 * more code examples
 * split Plottable mixin class into separate mixins for each ROOT TAtt[Line,Marker,Fill]
 * automatic pythonizations
