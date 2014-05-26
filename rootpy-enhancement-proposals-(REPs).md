@@ -6,6 +6,7 @@
 * automatic pythonizations
   * ROOT get/setters -> python descriptors
   * automatic argument/return converters (colours, automate ``asrootpy()``)
+  * will reduce the amount of boilerplate code in rootpy
   * see https://github.com/rootpy/rootpy/pull/366
 * improve the logger exception handling
   * see https://github.com/rootpy/rootpy/issues/212
