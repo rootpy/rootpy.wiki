@@ -15,6 +15,7 @@
   * new functions in root_numpy?
   * http://root.cern.ch/root/html524/TMVA__DataSet.html
 * RooDataset <-> NumPy array conversion
+  * new functions in root_numpy?
   * http://root.cern.ch/root/html/RooDataSet.html
 * improved IPython integration
   * embedded ROOT canvases that are interactive? JavaScript widget for IPython
