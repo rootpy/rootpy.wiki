@@ -21,6 +21,7 @@ Have some spare cycles? Feel free to contribute to any of the following enhancem
   * see https://github.com/rootpy/rootpy/pull/366
 * improve the logger exception handling
   * see https://github.com/rootpy/rootpy/issues/212
+  * read https://github.com/rootpy/rootpy/blob/master/rootpy/logger/magic.py
 * subclass TMVA classes and implement useful pythonizations
   * quickly create TMVA datasets directly from NumPy arrays
     * new functions in root_numpy?
