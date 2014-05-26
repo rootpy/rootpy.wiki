@@ -8,6 +8,7 @@ Have some spare cycles? Feel free to contribute to any of the following enhancem
   * coverage
   * layout and organization of documentation at [rootpy.org](http://www.rootpy.org)
 * more code examples
+* split Plottable mixin class into separate mixins for each ROOT TAtt[Line,Marker,Fill]
 * automatic pythonizations
   * ROOT get/setters -> python descriptors
   * automatic argument/return converters (colours, automate ``asrootpy()``)
