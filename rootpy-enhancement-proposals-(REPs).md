@@ -2,7 +2,7 @@
   * root_numpy already has 100% coverage but coverage is lacking in rootpy
 * improve documentation
   * coverage
-  * layout and organization of documentation at [rootpy.org](rootpy.org)
+  * layout and organization of documentation at [rootpy.org](http://www.rootpy.org)
 * automatic pythonizations
   * ROOT get/setters -> python descriptors
   * automatic argument/return converters (colours, etc.)
