@@ -10,6 +10,9 @@ Have some spare cycles? Feel free to contribute to any of the following enhancem
   * improve layout and organization of documentation at [rootpy.org](http://www.rootpy.org)
 * more code examples
 * split Plottable mixin class into separate mixins for each ROOT TAtt[Line,Marker,Fill]
+* axcii-art histograms/graphs/functions! Yes.
+  * http://root.cern.ch/phpBB3/viewtopic.php?f=3&t=14452#p75431
+  * http://root.cern.ch/phpBB3/viewtopic.php?f=12&t=10786
 * automatic pythonizations
   * ROOT get/setters -> python descriptors
   * automatic argument/return converters (colours, automate ``asrootpy()``)
