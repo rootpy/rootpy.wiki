@@ -24,7 +24,7 @@ Have some spare cycles? Feel free to contribute to any of the following enhancem
   * see https://github.com/rootpy/rootpy/issues/212
   * read https://github.com/rootpy/rootpy/blob/master/rootpy/logger/magic.py
 * rewrite rootpy.batch
-  * or make PROOF more Python-friendly?
+  * or remove it and make PROOF more Python-friendly?
   * support for remote workers?
   * benefit from blaze integration? (see below)
 * subclass TMVA classes and implement useful pythonizations
