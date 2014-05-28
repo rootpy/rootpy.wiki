@@ -14,3 +14,4 @@ Useful links:
 * Cling: http://root.cern.ch/drupal/content/cling
 * Cling at CHEP 2012: http://indico.cern.ch/contributionDisplay.py?contribId=255&confId=149557
 * iminuit: https://github.com/iminuit/iminuit
+* probfit: https://github.com/iminuit/probfit
