@@ -2,7 +2,7 @@ Proposed improvements to the rootpy projects (rootpy, root_numpy, ...) are colle
 
 Have some spare cycles? Feel free to contribute to any of the following enhancements, or a new enhancement of your own.
 
-### core rootpy enhancements
+### Core rootpy enhancements
 
 * improve test coverage
   * root_numpy already has 100% coverage but coverage is lacking in rootpy
@@ -26,7 +26,7 @@ Have some spare cycles? Feel free to contribute to any of the following enhancem
   * support for remote workers?
   * benefit from blaze integration? (see below)
 
-### extra rootpy enhancements
+### Extra rootpy enhancements
 
 * ascii-art histograms/graphs/functions! Yes.
   * http://root.cern.ch/phpBB3/viewtopic.php?f=3&t=14452#p75431
@@ -56,7 +56,7 @@ Have some spare cycles? Feel free to contribute to any of the following enhancem
   * see https://github.com/rootpy/rootpy/pull/433
 * Python-friendly PROOF
 
-### interfacing with other Python packages
+### Interfacing with other Python packages
 
 * improved IPython integration
   * embedded ROOT canvases that are interactive? JavaScript widget for IPython
