@@ -12,8 +12,6 @@ Have some spare cycles? Feel free to contribute to any of the following enhancem
   * add missing API docs using the NumPy doc format: https://github.com/numpy/numpy/blob/master/doc/HOWTO_DOCUMENT.rst.txt
   * improve layout and organization of documentation at [rootpy.org](http://www.rootpy.org)
 * more code examples
-* split Plottable mixin class into separate mixins for each ROOT TAtt[Line,Marker,Fill]
-* pythonized text classes (TAttText, etc.)
 * automatic pythonizations (reduce the amount of boilerplate code in rootpy)
   * use rootpy's C++ method signature parsing ability https://github.com/rootpy/rootpy/blob/master/rootpy/utils/cpp.py
   * ROOT get/setters -> python descriptors
@@ -29,6 +27,8 @@ Have some spare cycles? Feel free to contribute to any of the following enhancem
 
 ### Extra enhancements
 
+* split Plottable mixin class into separate mixins for each ROOT TAtt[Line,Marker,Fill]
+* pythonized text classes (TAttText, etc.)
 * ascii-art histograms/graphs/functions! Yes.
   * http://root.cern.ch/phpBB3/viewtopic.php?f=3&t=14452#p75431
   * http://root.cern.ch/phpBB3/viewtopic.php?f=12&t=10786
