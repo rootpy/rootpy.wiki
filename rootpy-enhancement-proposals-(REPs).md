@@ -12,6 +12,7 @@ Have some spare cycles? Feel free to contribute to any of the following enhancem
   * improve layout and organization of documentation at [rootpy.org](http://www.rootpy.org)
 * more code examples
 * split Plottable mixin class into separate mixins for each ROOT TAtt[Line,Marker,Fill]
+* pythonized text classes (TAttText, etc.)
 * implement easier ways to position/size painted objects by absolute pixel dimensions instead of ROOT's default of using relative fractions of the pad width/height (hard to control in general).
 * ascii-art histograms/graphs/functions! Yes.
   * http://root.cern.ch/phpBB3/viewtopic.php?f=3&t=14452#p75431
