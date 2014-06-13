@@ -23,7 +23,7 @@ Have some spare cycles? Feel free to contribute to any of the following enhancem
 * improve the logger exception handling
   * see https://github.com/rootpy/rootpy/issues/212
   * read https://github.com/rootpy/rootpy/blob/master/rootpy/logger/magic.py
-* rewrite rootpy.batch or remove it
+* rewrite rootpy.batch or remove it (place in separate package)
   * support for remote workers?
   * benefit from blaze integration? (see below)
 
