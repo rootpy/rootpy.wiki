@@ -13,11 +13,11 @@ Have some spare cycles? Feel free to contribute to any of the following enhancem
 * more code examples
 * split Plottable mixin class into separate mixins for each ROOT TAtt[Line,Marker,Fill]
 * pythonized text classes (TAttText, etc.)
-* automatic pythonizations
+* automatic pythonizations (reduce the amount of boilerplate code in rootpy)
+  * use rootpy's C++ method signature parsing ability
   * ROOT get/setters -> python descriptors
   * automatic argument/return converters (colours, automate ``asrootpy()``)
-  * automatic keyword argument support 
-  * will reduce the amount of boilerplate code in rootpy
+  * automatic keyword argument support
   * see https://github.com/rootpy/rootpy/pull/366
 * improve the logger exception handling
   * see https://github.com/rootpy/rootpy/issues/212
