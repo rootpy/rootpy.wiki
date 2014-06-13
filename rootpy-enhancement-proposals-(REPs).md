@@ -49,7 +49,7 @@ Have some spare cycles? Feel free to contribute to any of the following enhancem
   * compare TMVA with scikit-learn
     * see http://betatim.github.io/posts/matching-machine-learning/
 
-### [Py]ROOT enhancements (mainly on the C++ side)
+### [Py]ROOT enhancements
 
 * Python 3 support
   * PyROOT and root_numpy must support use of PyCapsules in addition to PyCObjects
