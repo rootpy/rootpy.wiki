@@ -19,6 +19,7 @@ Have some spare cycles? Feel free to contribute to any of the following enhancem
   * automatic keyword argument support
   * see https://github.com/rootpy/rootpy/pull/366
 * improve the logger exception handling
+  * might also require changes on the [Py]ROOT side
   * see https://github.com/rootpy/rootpy/issues/212
   * read https://github.com/rootpy/rootpy/blob/master/rootpy/logger/magic.py
 * rewrite rootpy.batch or remove it (place in separate package)
