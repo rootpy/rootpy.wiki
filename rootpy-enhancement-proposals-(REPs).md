@@ -56,7 +56,7 @@ Have some spare cycles? Feel free to contribute to any of the following enhancem
   * see https://github.com/rootpy/rootpy/pull/433
 * Python-friendly PROOF
 
-### Interfacing with other Python packages
+### interfacing with other Python packages
 
 * improved IPython integration
   * embedded ROOT canvases that are interactive? JavaScript widget for IPython
