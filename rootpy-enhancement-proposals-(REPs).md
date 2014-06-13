@@ -14,7 +14,7 @@ Have some spare cycles? Feel free to contribute to any of the following enhancem
 * split Plottable mixin class into separate mixins for each ROOT TAtt[Line,Marker,Fill]
 * pythonized text classes (TAttText, etc.)
 * automatic pythonizations (reduce the amount of boilerplate code in rootpy)
-  * use rootpy's C++ method signature parsing ability
+  * use rootpy's C++ method signature parsing ability https://github.com/rootpy/rootpy/blob/master/rootpy/utils/cpp.py
   * ROOT get/setters -> python descriptors
   * automatic argument/return converters (colours, automate ``asrootpy()``)
   * automatic keyword argument support
