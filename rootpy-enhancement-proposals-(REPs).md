@@ -2,7 +2,7 @@ Proposed improvements to the rootpy projects (rootpy, root_numpy, ...) are colle
 
 Have some spare cycles? Feel free to contribute to any of the following enhancements, or a new enhancement of your own.
 
-# rootpy/root_numpy
+### rootpy/root_numpy
 
 * improve test coverage
   * root_numpy already has 100% coverage but coverage is lacking in rootpy
@@ -55,7 +55,7 @@ Have some spare cycles? Feel free to contribute to any of the following enhancem
   * add common stats functions collected from various CINT macros floating around
   * automated RooWorkspace diagnostics (command-line tools and browser interface)
 
-## PyROOT (mainly C++ side)
+### PyROOT (mainly C++ side)
 
 * Python 3 support
   * PyROOT and root_numpy must support use of PyCapsules in addition to PyCObjects
@@ -63,7 +63,7 @@ Have some spare cycles? Feel free to contribute to any of the following enhancem
   * watch development of PyPyROOT http://root.cern.ch/drupal/content/pypyroot
   * see https://github.com/rootpy/rootpy/pull/433
 
-## Interfacing with external libraries
+### Interfacing with external libraries
 
 * improved IPython integration
   * embedded ROOT canvases that are interactive? JavaScript widget for IPython
