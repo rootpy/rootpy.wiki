@@ -15,7 +15,7 @@ Have some spare cycles? Feel free to contribute to any of the following enhancem
   * use rootpy's C++ method signature parsing ability https://github.com/rootpy/rootpy/blob/master/rootpy/utils/cpp.py
   * automatically create [descriptors](http://nbviewer.ipython.org/urls/gist.github.com/ChrisBeaumont/5758381/raw/descriptor_writeup.ipynb) from ROOT get/setters
   * automatic argument/return converters (colours, automate ``asrootpy()``)
-  * automatic keyword argument support
+  * automatic keyword argument support (or push this to the PyROOT side, although definitely possible in rootpy)
   * see https://github.com/rootpy/rootpy/pull/366
 * improve the logger exception handling
   * might also require changes on the [Py]ROOT side
