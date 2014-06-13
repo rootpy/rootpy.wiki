@@ -52,7 +52,7 @@ Have some spare cycles? Feel free to contribute to any of the following enhancem
   * watch development of PyPyROOT http://root.cern.ch/drupal/content/pypyroot
   * see https://github.com/rootpy/rootpy/pull/433
 
-### Interfacing with external libraries
+### Interfacing with other Python packages
 
 * improved IPython integration
   * embedded ROOT canvases that are interactive? JavaScript widget for IPython
