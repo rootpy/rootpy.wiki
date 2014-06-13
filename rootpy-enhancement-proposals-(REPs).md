@@ -6,38 +6,29 @@ Have some spare cycles? Feel free to contribute to any of the following enhancem
 
 * improve test coverage
   * root_numpy already has 100% coverage but coverage is lacking in rootpy
-
 * improve documentation
   * increase coverage
   * add missing API docs using the NumPy doc format: https://github.com/numpy/numpy/blob/master/doc/HOWTO_DOCUMENT.rst.txt
   * improve layout and organization of documentation at [rootpy.org](http://www.rootpy.org)
-
 * more code examples
-
 * split Plottable mixin class into separate mixins for each ROOT TAtt[Line,Marker,Fill]
-
 * implement easier ways to position/size painted objects by absolute pixel dimensions instead of ROOT's default of using relative fractions of the pad width/height (hard to control in general).
-
 * ascii-art histograms/graphs/functions! Yes.
   * http://root.cern.ch/phpBB3/viewtopic.php?f=3&t=14452#p75431
   * http://root.cern.ch/phpBB3/viewtopic.php?f=12&t=10786
-
 * automatic pythonizations
   * ROOT get/setters -> python descriptors
   * automatic argument/return converters (colours, automate ``asrootpy()``)
   * automatic keyword argument support 
   * will reduce the amount of boilerplate code in rootpy
   * see https://github.com/rootpy/rootpy/pull/366
-
 * improve the logger exception handling
   * see https://github.com/rootpy/rootpy/issues/212
   * read https://github.com/rootpy/rootpy/blob/master/rootpy/logger/magic.py
-
 * rewrite rootpy.batch
   * or remove it and make PROOF more Python-friendly?
   * support for remote workers?
   * benefit from blaze integration? (see below)
-
 * subclass TMVA classes and implement useful pythonizations
   * quickly create TMVA datasets directly from NumPy arrays
     * new functions in root_numpy?
@@ -46,11 +37,9 @@ Have some spare cycles? Feel free to contribute to any of the following enhancem
     * new functions in root_numpy?
   * compare TMVA with scikit-learn
     * see http://betatim.github.io/posts/matching-machine-learning/
-
 * RooDataset <-> NumPy array conversion
   * new functions in root_numpy?
   * http://root.cern.ch/root/html/RooDataSet.html
-
 * more RooFit/RooStats coverage
   * add common stats functions collected from various CINT macros floating around
   * automated RooWorkspace diagnostics (command-line tools and browser interface)
@@ -68,7 +57,6 @@ Have some spare cycles? Feel free to contribute to any of the following enhancem
 * improved IPython integration
   * embedded ROOT canvases that are interactive? JavaScript widget for IPython
   * fetch and cache ROOT documentation on-demand for a class/method/function
-
 * ROOT <-> blaze: the next generation of NumPy
   * new package root_blaze or blazing_root? ;)
   * fork root_numpy?
