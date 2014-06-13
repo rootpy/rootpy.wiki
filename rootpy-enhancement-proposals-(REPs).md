@@ -2,7 +2,7 @@ Proposed improvements to the rootpy projects (rootpy, root_numpy, ...) are colle
 
 Have some spare cycles? Feel free to contribute to any of the following enhancements, or a new enhancement of your own.
 
-### rootpy enhancements
+### core rootpy enhancements
 
 * improve test coverage
   * root_numpy already has 100% coverage but coverage is lacking in rootpy
@@ -13,10 +13,6 @@ Have some spare cycles? Feel free to contribute to any of the following enhancem
 * more code examples
 * split Plottable mixin class into separate mixins for each ROOT TAtt[Line,Marker,Fill]
 * pythonized text classes (TAttText, etc.)
-* implement easier ways to position/size painted objects by absolute pixel dimensions instead of ROOT's default of using relative fractions of the pad width/height (hard to control in general).
-* ascii-art histograms/graphs/functions! Yes.
-  * http://root.cern.ch/phpBB3/viewtopic.php?f=3&t=14452#p75431
-  * http://root.cern.ch/phpBB3/viewtopic.php?f=12&t=10786
 * automatic pythonizations
   * ROOT get/setters -> python descriptors
   * automatic argument/return converters (colours, automate ``asrootpy()``)
@@ -26,10 +22,22 @@ Have some spare cycles? Feel free to contribute to any of the following enhancem
 * improve the logger exception handling
   * see https://github.com/rootpy/rootpy/issues/212
   * read https://github.com/rootpy/rootpy/blob/master/rootpy/logger/magic.py
-* rewrite rootpy.batch
-  * or remove it and make PROOF more Python-friendly?
+* rewrite rootpy.batch or remove it
   * support for remote workers?
   * benefit from blaze integration? (see below)
+
+### extra rootpy enhancements
+
+* ascii-art histograms/graphs/functions! Yes.
+  * http://root.cern.ch/phpBB3/viewtopic.php?f=3&t=14452#p75431
+  * http://root.cern.ch/phpBB3/viewtopic.php?f=12&t=10786
+* implement easier ways to position/size painted objects by absolute pixel dimensions instead of ROOT's default of using relative fractions of the pad width/height (hard to control in general).
+* RooDataset <-> NumPy array conversion
+  * new functions in root_numpy?
+  * http://root.cern.ch/root/html/RooDataSet.html
+* more RooFit/RooStats coverage
+  * add common stats functions collected from various CINT macros floating around
+  * automated RooWorkspace diagnostics (command-line tools and browser interface)
 * subclass TMVA classes and implement useful pythonizations
   * quickly create TMVA datasets directly from NumPy arrays
     * new functions in root_numpy?
@@ -38,20 +46,15 @@ Have some spare cycles? Feel free to contribute to any of the following enhancem
     * new functions in root_numpy?
   * compare TMVA with scikit-learn
     * see http://betatim.github.io/posts/matching-machine-learning/
-* RooDataset <-> NumPy array conversion
-  * new functions in root_numpy?
-  * http://root.cern.ch/root/html/RooDataSet.html
-* more RooFit/RooStats coverage
-  * add common stats functions collected from various CINT macros floating around
-  * automated RooWorkspace diagnostics (command-line tools and browser interface)
 
-### PyROOT enhancements
+### PyROOT/ROOT enhancements (mainly on the C++ side)
 
 * Python 3 support
   * PyROOT and root_numpy must support use of PyCapsules in addition to PyCObjects
 * non-CPython support (PyPy)
   * watch development of PyPyROOT http://root.cern.ch/drupal/content/pypyroot
   * see https://github.com/rootpy/rootpy/pull/433
+* Python-friendly PROOF
 
 ### Interfacing with other Python packages
 
