@@ -5,7 +5,7 @@ Have some spare cycles? Feel free to contribute to any of the following enhancem
 ### Core enhancements
 
 * review, clean up, and prune existing code
-* improve test coverage
+* improve test coverage (target >90% coverage)
   * root_numpy already has 100% coverage but coverage is lacking in rootpy
 * improve documentation
   * increase coverage
