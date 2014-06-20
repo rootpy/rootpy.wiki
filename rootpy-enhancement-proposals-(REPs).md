@@ -57,7 +57,7 @@ Have some spare cycles? Feel free to contribute to any of the following enhancem
   * watch development of PyPyROOT http://root.cern.ch/drupal/content/pypyroot
   * see https://github.com/rootpy/rootpy/pull/433
 * Python-friendly PROOF
-* fix components of ROOT that write directly on stdout instead of using ROOT's logging system
+* fix components of ROOT that write directly on stdout instead of using ROOT's logging system. rootpy implements a rather hacky way of temporarily redirecting stdout to /dev/null to silence noisy ROOT function calls: https://github.com/rootpy/rootpy/blob/master/rootpy/utils/silence.py
 
 ### Interfacing with other Python packages
 
