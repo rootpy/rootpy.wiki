@@ -57,6 +57,7 @@ Have some spare cycles? Feel free to contribute to any of the following enhancem
   * watch development of PyPyROOT http://root.cern.ch/drupal/content/pypyroot
   * see https://github.com/rootpy/rootpy/pull/433
 * Python-friendly PROOF
+* fix components of ROOT that write directly on stdout instead of using ROOT's logging system
 
 ### Interfacing with other Python packages
 
