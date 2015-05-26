@@ -1,7 +1,6 @@
 * [Enhancement Proposals](https://github.com/rootpy/rootpy/wiki/rootpy-enhancement-proposals-(REPs))
 * [Release Schedule](https://github.com/rootpy/rootpy/wiki/Release-Schedule)
 * [Upcoming Events](https://github.com/rootpy/rootpy/wiki/Upcoming-Events)
-* [Web Server and Continuous Integration](https://github.com/rootpy/rootpy/wiki/Web-Server-and-Continuous-Integration)
 
 Useful links:
 
